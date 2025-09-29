@@ -1,5 +1,6 @@
 # FuckeryMenu
 ### AI GENERATED!!!!!!!!!
+# ALSO OUT OF DATE, FUCKERYMENU IS NO LONGER UPDATED FROM HERE AND IS DEVELOPED PRIVATELY ON WEBSIM.COM.
 
 FuckeryMenu is a menu i made for fun to fuck around with websites. You need tampermonkey to use it, should apply to all websites.
 
